@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://scrap-collectors.github.io/scrapcollectors.in/sitemap.xml

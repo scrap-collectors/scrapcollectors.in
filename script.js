@@ -56,7 +56,7 @@ window.addEventListener('scroll', updateActiveNav);
 
 // ===== Counter Animation =====
 function animateCounters() {
-    const counters = document.querySelectorAll('.stat-number');
+    const counters = document.querySelectorAll('.stat-number[data-count]');
 
     counters.forEach(counter => {
         const target = parseInt(counter.getAttribute('data-count'));

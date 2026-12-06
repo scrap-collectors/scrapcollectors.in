@@ -2,7 +2,62 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://scrap-collectors.github.io/scrapcollectors.in/</loc>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://scrap-collectors.github.io/scrapcollectors.in/iron-scrap-buyers-hyderabad/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scrap-collectors.github.io/scrapcollectors.in/copper-scrap-buyers-hyderabad/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scrap-collectors.github.io/scrapcollectors.in/aluminium-scrap-buyers-hyderabad/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scrap-collectors.github.io/scrapcollectors.in/brass-scrap-buyers-hyderabad/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scrap-collectors.github.io/scrapcollectors.in/battery-scrap-enquiries-hyderabad/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scrap-collectors.github.io/scrapcollectors.in/plastic-scrap-buyers-hyderabad/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scrap-collectors.github.io/scrapcollectors.in/industrial-scrap-buyers-hyderabad/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scrap-collectors.github.io/scrapcollectors.in/machinery-scrap-hyderabad/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scrap-collectors.github.io/scrapcollectors.in/ac-scrap-buyers-hyderabad/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scrap-collectors.github.io/scrapcollectors.in/ewaste-collection-hyderabad/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scrap-collectors.github.io/scrapcollectors.in/paper-cardboard-scrap-hyderabad/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

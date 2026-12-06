@@ -110,24 +110,46 @@ animateElements.forEach((el, index) => {
     animateOnScroll.observe(el);
 });
 
-// ===== Contact Form =====
+// ===== WhatsApp Enquiry Form =====
 const contactForm = document.getElementById('contactForm');
 const formSuccess = document.getElementById('formSuccess');
 
-contactForm.addEventListener('submit', (e) => {
-    e.preventDefault();
+if (contactForm) {
+    contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
 
-    // Simulate form submission
-    const submitBtn = contactForm.querySelector('button[type="submit"]');
-    const originalText = submitBtn.innerHTML;
-    submitBtn.innerHTML = 'Sending...';
-    submitBtn.disabled = true;
+        const data = new FormData(contactForm);
+        const name = String(data.get('name') || '').trim();
+        const phone = String(data.get('phone') || '').trim();
+        const email = String(data.get('email') || '').trim();
+        const service = contactForm.querySelector('#service');
+        const serviceLabel = service && service.selectedOptions.length
+            ? service.selectedOptions[0].text
+            : 'Not specified';
+        const message = String(data.get('message') || '').trim();
 
-    setTimeout(() => {
-        contactForm.style.display = 'none';
-        formSuccess.classList.add('show');
-    }, 1500);
-});
+        const enquiry = [
+            'Hello Scrap Collectors! I would like a scrap quote.',
+            '',
+            'Name: ' + name,
+            'Phone: ' + phone,
+            'Email: ' + (email || 'Not provided'),
+            'Scrap category: ' + serviceLabel,
+            'Details / approximate quantity: ' + (message || 'I will share details on WhatsApp.'),
+            'Location: Hyderabad',
+            '',
+            'Please let me know the next steps.'
+        ].join('\n');
+
+        const whatsappUrl = 'https://wa.me/918522922143?text=' + encodeURIComponent(enquiry);
+        window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+
+        if (formSuccess) {
+            formSuccess.classList.add('show');
+            formSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+    });
+}
 
 // ===== Smooth Scroll for Anchor Links =====
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
